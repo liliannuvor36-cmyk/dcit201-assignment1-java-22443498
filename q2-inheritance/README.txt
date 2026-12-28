@@ -6,7 +6,7 @@ Open the terminal in the `q2-inheritance` folder and run:
 
 ```bash
 javac *.java
-java TransportTest
+java VehicleTest
 ```
 
 ## 2. Explanation of the Final Method
